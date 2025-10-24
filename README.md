@@ -16,13 +16,13 @@ This repository contains my learning and practice files from the **TypeScript co
 - Special types: `any`, `unknown`, `void`, `null`, `undefined`, `never`  
 - Type inference & type annotations  
 
-# Interfaces & Type Aliases
+### Interfaces & Type Aliases
 - Creating and extending interfaces  
 - Defining type aliases  
 - Difference between interfaces and type aliases  
 - Union and intersection types  
 
-# Classes & Objects
+### Classes & Objects
 - Class and object definitions  
 - Constructors and methods  
 - `this` keyword  
@@ -32,21 +32,21 @@ This repository contains my learning and practice files from the **TypeScript co
 - Static members  
 - Abstract classes and methods  
 
-# Functions
+### Functions
 - Function types  
 - Optional and default parameters  
 - Rest parameters  
 - Function overloading  
 
-# Generics
+### Generics
 - Generic functions, interfaces, and classes  
 - Understanding the “one catch” in generics  
 
-# Modules
+### Modules
 - Importing and exporting modules  
 - Default exports  
 
-# Advanced Concepts
+### Advanced Concepts
 - Type assertions & casting  
 - Non-null assertion operator  
 - Type guards and narrowing (`typeof`, `instanceof`)  
