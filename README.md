@@ -5,12 +5,12 @@ This repository contains my learning and practice files from the **TypeScript co
 <br>
 
 ## 🚀 Topics Covered
-# Basics
+### Basics
 - What is TypeScript?
 - Setting up and compiling TypeScript
 - Using tsconfig.json
 
-# Data Types
+### Data Types
 - Primitive types: `number`, `string`, `boolean`  
 - Reference types: `arrays`, `tuples`, `enums`  
 - Special types: `any`, `unknown`, `void`, `null`, `undefined`, `never`  
